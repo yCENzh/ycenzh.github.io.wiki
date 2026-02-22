@@ -1,6 +1,6 @@
 # Private
 [fuwari](https://github.com/yCENzh/fuwari/)
-[Data](https://github.com/yCENzh/DataHeaven/)
+[Data](https://github.com/yCENzh/private/)
 
 # Public
 [fuwari](https://github.com/yCENzh/Fuwari-yCENzh/)
