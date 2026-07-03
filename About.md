@@ -4,3 +4,4 @@
 4. [BlogFinder](https://bf.zzxworld.com/s/1689)
 5. [个人商店](https://storeweb.cn/site/o/2520)
 6. [集博栈](https://www.zhblogs.net/site/019ded7f-6fc7-7678-a84c-a1300cbd72fb)
+7. [BlogsClub](https://www.blogsclub.org/blog/780.html)
