@@ -1,2 +1,6 @@
 1. [开往](https://www.travellings.cn/coder-1024.html)
 2. [十年之约](https://www.foreverblog.cn/blog/7055.html)
+3. [博友圈](https://www.boyouquan.com/blogs/fuwari.oh1.top)
+4. [BlogFinder](https://bf.zzxworld.com/s/1689)
+5. [个人商店](https://storeweb.cn/site/o/2520)
+6. [集博栈](https://www.zhblogs.net/site/019ded7f-6fc7-7678-a84c-a1300cbd72fb)
